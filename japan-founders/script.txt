@@ -1,0 +1,336 @@
+A: Welcome in. Today's a big one. We're doing the founding stories of Japanese companies. Not the polished version you read on a corporate website, but how these companies actually got started, often in burned-out cities, with almost no money, and sometimes with the government actively getting in their way.
+B: And I'll say up front, this is a topic where the myth and the reality are pretty far apart. There's one story that says Japan's economic miracle was planned by brilliant bureaucrats at MITI, the Ministry of International Trade and Industry. And there's another story that says it was all scrappy founders working out of sheds. The truth is messier, and honestly more interesting.
+A: Which is the whole thread of the episode. For every company, we're going to ask: how much help did they really get? From the state, from the big banks, from the old zaibatsu, from the American military? And where did they win in spite of all that?
+B: So here's the lineup. We start with Toyota, which begins not with cars but with a carpenter's son building wooden looms. Then Honda, which is the purest underdog story in Japanese industry, a guy who literally strapped army surplus engines onto bicycles and later told MITI to its face that it couldn't stop him from making cars.
+A: Then energy. The man the Japanese press called the Demon of Electric Power, and a dam in the Northern Alps that cost a hundred and seventy-one lives and nearly broke the company that built it.
+B: Then we switch to consumer stories. Kirin, which starts with a Norwegian-American brewer in Yokohama and ends up as the poster child for zaibatsu backing. And Namco, which starts with two mechanical rocking horses on a department store roof and ends with Pac-Man.
+A: Five companies, about a hundred years of history. And a quick ground rule. When we give a number or a quote, it comes from the company's own published history, a government or World Bank record, or serious academic work. Where something is a legend or a family story, we'll flag it.
+B: Because there are a lot of legends. Japanese corporate history loves a good legend.
+A: It really does. Okay. Let's go to Shizuoka, 1867.
+B: Toyota. Or, as it was originally spelled, Toyoda, with a D. We'll get to the spelling.
+A: So, Sakichi Toyoda is born in March 1867 in a farming village called Yamaguchi, in what's now Kosai, in Shizuoka prefecture. That's right at the very end of the Edo period. The shogunate falls basically as he's learning to walk.
+B: So he grows up in the Meiji era, which is Japan sprinting to industrialize.
+A: Exactly. His father, Ikichi, is a farmer and a carpenter, and he teaches Sakichi carpentry. That turns out to matter a lot, because Sakichi's first inventions are made of wood. And the thing he's surrounded by in that village is hand weaving. The women in the area, including his mother, weave cloth on hand looms, and it's slow, punishing work.
+B: And textiles were the core of Meiji industry. Before cars, before steel, Japan's industrial revolution was cotton and silk.
+A: Right. So the young Sakichi is a reader, he runs a little study group for local teenagers, and he goes up to Tokyo to see a national industrial exhibition in Ueno, where he sees imported machinery. And he basically decides his life's work is going to be making a better loom.
+B: Which, by the way, is not a glamorous dream. He's not saying, I'm going to build an empire. He's saying, I'm going to make this one machine better.
+A: And he does it over and over. Around 1890 he builds the Toyoda wooden hand loom, and he gets his first patent on it in 1891. Then in 1896 he builds the Toyoda power loom, which Toyota Industries describes as Japan's first powered loom. And it's still partly wooden, because that's what a carpenter's son could build cheaply.
+B: And who sells these looms? This is the first appearance of a big name.
+A: Mitsui. The trading company Mitsui and Company partners with him to market the looms. So already you see the pattern. Toyoda is the inventor, but the distribution and the money connections come through one of the great zaibatsu houses.
+B: Hold that thought. Mitsui is going to come back at a really important moment.
+A: So Sakichi keeps iterating for decades. Business partners come and go, there are companies he loses control of, it's a bumpy ride. And the big breakthrough is the Type G automatic loom, completed in 1924. The headline feature is that it can change the shuttle, which is the part carrying the thread, without stopping the machine.
+B: And the less flashy feature is the one that ended up shaping the world.
+A: Yes. The loom stops itself when a thread breaks. That sounds small, but think about what it means. Before that, you needed a person watching every loom, because a broken thread meant a whole run of defective cloth. Now the machine detects the problem and stops. So one worker can look after a lot of looms.
+B: And that idea has a name. Jidoka. Usually translated as automation with a human touch, or autonomous automation. The machine stops itself the moment something goes wrong, so a problem is never passed down the line.
+A: And jidoka becomes one of the two pillars of the Toyota Production System, decades later. It's wild that it starts as a loom feature.
+B: Okay, so Toyoda Automatic Loom Works gets founded in 1926 to make the Type G. And the Type G is good. Like, internationally good.
+A: Two hundred and five of them get installed at weaving mills in India, according to Toyota's own history. And that gets the attention of Platt Brothers, the British loom maker in Oldham. Platt was one of the biggest textile machinery makers in the world.
+B: The empire strikes back.
+A: Kind of. Platt decides it wants to buy the patents. And here's where Mitsui comes back in. The first meeting, in June 1929, happens at Mitsui's Nagoya branch, with a Platt executive and someone from Mitsui's London office. The negotiation runs through Mitsui. And then Sakichi's son, Kiichiro, travels to England and signs the agreement at Platt on December 21, 1929.
+B: And the price?
+A: A hundred thousand pounds sterling, in four annual payments of twenty-five thousand pounds. Toyota's history says each payment was about two hundred and fifty thousand yen at the time. Later, Platt complained about the manufacturing know-how, and in 1934 the unpaid balance was cut, so the total actually paid was eighty-three thousand five hundred pounds.
+B: Still a fortune.
+A: Still a fortune. And there's a fun academic wrinkle here. A University of Tokyo historian, Kazuo Wada, points out that the contract was actually in Kiichiro's own name, not the company's, because Kiichiro was the patent holder on the shuttle-change mechanism. And Platt ended up making only a handful of these looms.
+B: So the popular story is that Platt bought the patents to kill a competitor. The research is more like, maybe, maybe not.
+A: Right, we'll leave that as unresolved. But the key thing is what Kiichiro was doing on that trip. He went through the US on the way to England, and the people with him later said he was obsessed with Ford's factories and the machine tools used to make cars. He handed off the American patent sales to a colleague so he could go study car plants.
+B: So he goes to sell the past and spends the whole trip shopping for the future.
+A: That's the episode in one sentence, honestly. And there's a family story you'll hear everywhere, that Sakichi told Kiichiro to take the loom money and build cars, as a service to the country. Sakichi died in October 1930. That deathbed handoff is how the family tells it, and I'd treat it as the family legend it is. But the Platt money really did help fund Kiichiro's automotive research.
+B: Okay, so now let's talk about what the car market looked like, because this is where the support question gets real.
+A: In the early 1930s, Japan's car market is basically American. Ford had an assembly plant in Yokohama, General Motors had one in Osaka, and they're assembling cars from imported parts. Which the government hates, for two reasons. It's a big hole in the trade balance, and the army wants a domestic truck industry for national defense.
+B: So the military is very much in this story.
+A: Very much. The Ministry of Commerce and Industry actually tried to create a national car industry itself. In 1931 it set up a committee, got three private companies to build cars to the Ministry's design, and they made nine prototypes in 1932. And that plan collapsed within two years.
+B: So the first attempt at a state-designed car industry just doesn't work.
+A: Doesn't work. Meanwhile, in September 1933, Kiichiro sets up an automobile department inside the loom company. Same year, Yoshisuke Ayukawa sets up the company that becomes Nissan.
+B: And the family was not universally thrilled, right? The loom business is a solid business. Cars are a money pit.
+A: Cars are an enormous money pit. And the loom company is effectively funding it. So the government then changes approach. Instead of designing cars itself, it decides to back private companies that are already building plants, on the government's conditions. And that becomes the Automotive Manufacturing Industries Law, which takes effect in July 1936.
+B: And this is the big one for the state support question.
+A: It's huge. Under that law, you need a government license to mass-produce cars. Toyoda Automatic Loom Works applies on July 23, 1936, and on September 19 it's designated a licensed company. Nissan gets licensed the same day. A third company, which later becomes Isuzu, doesn't get licensed until 1941.
+B: So for years there are basically two licensed domestic carmakers, and the law is explicitly designed to squeeze out Ford and GM.
+A: Which it does. Within a few years the American assembly operations in Japan are effectively shut down. So let's be really clear. Toyota did not grow up in a free market. Its early life is inside a protected, military-oriented industrial policy. The government also told them to use domestic materials and parts.
+B: But it's also true that the government's own car didn't work, and Toyoda's did.
+A: Both things are true. That's going to be the theme all day.
+B: Okay, the cars themselves.
+A: The A1 prototype passenger car in 1935, the G1 truck later that year, and the Model AA sedan in 1936. And in 1936 there's a public contest for a new logo, and out of that the name changes from Toyoda to Toyota. The reasons usually given are that it sounds cleaner, and that written in katakana, Toyota takes eight strokes, and eight is considered a lucky number in Japan. It also separated the car business from the family name a bit.
+B: Love that the most valuable car brand on earth partly came down to stroke count.
+A: And then Toyota Motor Company is formally established in August 1937. And immediately the war swallows everything. Production is controlled, it's mostly trucks for the military, materials are rationed. By 1945 the plants are damaged, and Japan is under American occupation.
+B: So let's jump to the moment Toyota almost dies. Because it does almost die.
+A: It really does. 1949. The occupation brings in a Detroit banker named Joseph Dodge to kill inflation. The Dodge Line. Tight money, balanced budgets, credit dries up. At the same time, car sales are decontrolled in October 1949, and the market flips. Suddenly dealers are selling trucks on monthly installments, and customers aren't paying.
+B: And Toyota's carrying all that credit.
+A: Yes. By late 1949 Toyota is losing money every month. Its own history says the operating loss hit about thirty-five million yen in November and nearly two hundred million in December. It literally needs a loan to make the December payroll.
+B: And Kiichiro had a very personal line on layoffs, right?
+A: He did. He'd had to deal with job cuts at the loom works in the Depression and he'd sworn never again. So in December 1949 he signs an agreement with the union. No job cuts, and in exchange the union takes a ten percent wage cut.
+B: And then the banks show up.
+A: And this is the second big support moment. The Bank of Japan's Nagoya branch brokers a syndicate of twenty-four banks, which lends Toyota a hundred and eighty-eight point two million yen to get through the year-end. But it comes with conditions. Toyota has to come up with a restructuring plan, and one condition the banks pushed was splitting the sales operation into its own company. That's Toyota Motor Sales, which is set up in 1950.
+B: So the central bank organizes a rescue, and the price of the rescue is control.
+A: Pretty much. And the restructuring plan means job cuts after all. So in April 1950 there's a strike. It lasts two months. In the end there are two thousand one hundred and forty-six job losses, mostly through voluntary retirement, and wages are cut another ten percent.
+B: And Kiichiro?
+A: On June 5, 1950, Kiichiro Toyoda resigns, taking responsibility for the dispute. The founder of Toyota Motor, the guy who spent the loom money on cars, steps down because he couldn't keep his promise not to lay people off.
+B: That's genuinely sad.
+A: It gets sadder. And then twenty days later, the Korean War starts.
+B: Oh, the timing.
+A: The timing is brutal. On June 25, 1950, North Korea invades the South. The US Army needs trucks, fast, and Japan is right there. By July 10, the Eighth Army's procurement office is asking Toyota about trucks. Toyota gets orders for 4,679 Model BM trucks in total, worth 3.66 billion yen. Production goes from six hundred and fifty a month to a thousand.
+B: So the company is rescued, first by a central-bank-organized loan, and then by American military procurement.
+A: That's the honest version. And Kiichiro was being lined up to come back as president, but he died in March 1952 before he could.
+B: So he never sees any of what comes next.
+A: Never sees it. Okay, now here's where it turns from a support story into a craft story. Because lots of companies got Korean War orders. What Toyota did with the breathing room is what made it Toyota.
+B: Taiichi Ohno.
+A: Taiichi Ohno. He came over from the family's spinning company in 1943, and after the war he's running the machine shop. And Toyota has a problem that's the opposite of Detroit's. It's tiny, it's short on cash, it can't afford huge piles of inventory, and it has to make lots of different vehicles in small numbers.
+B: And Kiichiro had already given them a phrase for this.
+A: Just in time. That phrase goes back to Kiichiro. Make only what's needed, when it's needed, in the amount needed. And Ohno turns it into a system. He's said one inspiration was American supermarkets, where shelves get restocked as customers take things off them. That becomes kanban, the card system where the downstream process pulls parts from upstream only when it uses them.
+B: So you have just-in-time from Kiichiro, and jidoka from Sakichi's loom.
+A: Father and son, the two pillars. And it's a system born of scarcity. If Toyota had been rich in 1950, it might have just copied the Ford model.
+B: I think that's the real insight. The poverty was the advantage.
+A: And the protection gave them the time to figure it out. Through the fifties and sixties, imported cars faced high tariffs and restrictions, and foreign investment in the car industry wasn't really opened until around 1971. So Toyota got to learn at home before it had to fight Detroit head on.
+B: So, Toyota report card. State help?
+A: Massive at key moments. A licensing law that kicked out Ford and GM. A rescue organized by the Bank of Japan. Korean War orders. Decades of tariff protection.
+B: And what's the founder part?
+A: Three generations of obsessive engineers. A loom so good the British paid to license it. Selling that to fund a moonshot. And a production system nobody in government could have designed, because it came from people on a shop floor who had no money.
+B: Okay. If Toyota is the story of a family that got a lot of help at the right moments, Honda is the story of a guy who mostly got in trouble with authority.
+A: Soichiro Honda. Born in 1906, in a village near Hamamatsu, also in Shizuoka, actually not that far from where Sakichi Toyoda grew up. His father was a blacksmith who also repaired bicycles.
+B: So again, a craftsman's kid.
+A: A craftsman's kid. At fifteen he goes to Tokyo as an apprentice at an auto repair shop called Art Shokai. And the early years are basically sweeping floors and babysitting the owner's kid, until he gets to touch engines.
+B: And he's good.
+A: He's very good. By 1928 he's running his own Art Shokai branch back in Hamamatsu, and he's making good money repairing cars. Which leads to the first very Honda moment. In 1936 he decides repairs are boring and he wants to manufacture something. Piston rings.
+B: And his investors say?
+A: His investors say, why? You're making money. Honda's own history says they opposed it. So he gets a friend, Shichiro Kato, to be president of a new company, Tokai Seiki, and he works at the repair shop by day and on piston rings at night.
+B: And the piston rings don't work.
+A: They really don't. He fails over and over, and he realizes he doesn't actually understand metallurgy. So he enrolls as a part-time student at the Hamamatsu industrial school, which is now the engineering faculty of Shizuoka University. Grown man, running a business, sitting in classes.
+B: And then the Toyota connection.
+A: This is the great one. He gets a contract with Toyota Motor. He submits fifty piston rings for quality inspection, and three pass.
+B: Three out of fifty.
+A: Three out of fifty. So he spends almost two more years visiting universities and steel companies all over Japan to learn production technique, and eventually he's mass producing rings for Toyota and for Nakajima Aircraft. At its peak, Tokai Seiki has over two thousand employees.
+B: And then the war takes it away from him.
+A: In stages. After Pearl Harbor the company is put under the Ministry of Munitions. In 1942 Toyota takes a forty percent stake, and Honda gets bumped down from president to senior managing director. The men get drafted, so the workforce becomes women and schoolgirls from the volunteer corps, and Honda builds automated machines so that untrained workers can make precise rings.
+B: Which is an interesting echo of the loom, actually. Design the machine so the system doesn't depend on the master craftsman.
+A: That's a great connection. Then American bombing damages the plant, there's a big earthquake in the region in early 1945, and after the war he sells the business to Toyota.
+B: And then he takes a year off.
+A: He takes about a year off. And then, in September 1946, he founds the Honda Technical Research Institute in Hamamatsu. Which sounds grand. It's a small shed operation.
+B: And the product is the best founding product in this whole episode.
+A: It really is. Japan in 1946 is wrecked. Trains are packed, fuel is scarce, and people move themselves and their goods by bicycle. Honda gets his hands on small engines that were built to power the army's wireless radios. They were made by Mikuni Shoko, the carburetor company. And he buys up about five hundred of them.
+B: And clips them on bicycles.
+A: But not lazily. The norm at the time was that bicycle shops would just bolt on an engine kit. Honda's history says he took apart every single engine, reworked it, put it back together, mounted it on a bike, and test-rode it before selling it.
+B: The world's first predelivery inspection, on a war surplus moped.
+A: And people called them bata-bata, after the sound of the exhaust. And when the surplus engines run out, Honda designs his own, the A-Type, in 1947. That's the first product with the Honda name on it.
+B: And then the company.
+A: Honda Motor Company is founded on September 24, 1948, with capital of one million yen. In August 1949 they release the Dream D-Type, their first real motorcycle, frame and all. And that same month, Soichiro meets the most important person in Honda's history who isn't Soichiro.
+B: Takeo Fujisawa.
+A: Takeo Fujisawa. They're introduced by a mutual acquaintance who knew Honda from the piston ring days at Nakajima Aircraft. Fujisawa was a businessman who'd run a small cutting tool factory in Tokyo, and he was looking for an engineer worth backing.
+B: And it's the classic pairing. The genius engineer and the guy who actually runs the company.
+A: It's the template. The closest parallel in Japan is Ibuka and Morita at Sony, which was being built at almost exactly the same time. Fujisawa joins as managing director in October 1949, and he puts in money too. When Honda doubles its capital to two million yen that November, a quarter of the new money comes from Fujisawa.
+B: And the deal between them was basically, you never touch the money, I never touch the engines.
+A: That's how it's commonly told, and the way the company actually ran was close to that. Soichiro on technology, Fujisawa on finance, sales, and organization. Fujisawa built the dealer network, and he was the one who later pushed Honda to go straight to the US market.
+B: Okay, so they're growing fast. And then, 1954.
+A: 1954 is the near-death year. And it's a great story because it's not one problem, it's everything at once. In March 1954, Honda issues this grand declaration that they're going to compete in the Isle of Man TT, which at the time is the pinnacle of motorcycle racing.
+B: Wildly ambitious for a six-year-old company.
+A: And immediately after, the business falls apart. Honda's own history describes all four of its main products having problems at the same time. A new scooter called the Juno overheated and was way too heavy. Sales of the bicycle engine collapsed because it was looking dated. Their best-selling motorcycle had engine trouble nobody could diagnose. And another model had noisy gears.
+B: That's not a bad quarter, that's a bad year.
+A: It's a crisis. And here's the leadership moment. In April 1954, Fujisawa goes to the Saitama factory, gathers all the employees, and explains the situation to them frankly. They stop selling the faulty model until it's fixed, they ramp up a different one, and the union agrees to give up its May holidays to help.
+B: And financially?
+A: Financially, Fujisawa goes to their main bank, Mitsubishi Bank, at its Kyobashi branch, and is completely candid about how bad it is. And the branch manager convinces the bank's leadership to keep backing Honda.
+B: So there is support in the Honda story. It's just a bank manager, not a ministry.
+A: That's exactly how I'd put it. A banker taking a judgment call on two people. Not industrial policy.
+B: And the Isle of Man?
+A: The declaration is worth hearing, because it tells you what Honda thought he was doing. He'd seen his team get completely outclassed at a race in Brazil, and in the declaration he wrote, and this is from Honda's published history, I thought I was seeing the world, but now I realize that, inevitably, I had been far too preoccupied with the current situation in Japan. The world is now advancing at a tremendous speed.
+B: And there's a line about the mission.
+A: The mission of our Honda is to enlighten the world about the strength of Japanese industry. And remember, this is 1954. Made in Japan still means cheap.
+B: And it takes them five years just to show up.
+A: First race in June 1959. They finish, they win a team prize in the 125cc class, but they're not winning. 1960, better. And then in June 1961, on their third attempt, Honda takes the top five places in both the 125cc and the 250cc classes.
+B: Top five in both. That's not a win, that's a statement.
+A: That's a statement. And meanwhile, the product that actually makes Honda rich arrives in 1958. The Super Cub. A step-through 50cc bike that's easy enough for anyone to ride. In 1959 they set up American Honda in Los Angeles, with a tiny team, and in the US the Super Cub becomes the face of that famous ad campaign, You meet the nicest people on a Honda. It reframed motorcycles away from leather jackets and gangs.
+B: The Super Cub has gone on to be one of the best-selling motor vehicles in history.
+A: Honda says it's the best-selling motor vehicle series of all time. Okay. Now the MITI fight. This is the part I've been waiting for.
+B: Go.
+A: In May 1961, MITI comes out with a policy for the auto industry, which later becomes a bill called the Temporary Measures Law for the Promotion of Specified Industries. The idea is that trade liberalization is coming, foreign cars will be allowed in, and Japanese carmakers are too small and too numerous to survive. So MITI wants to consolidate them.
+B: Which, on paper, isn't crazy.
+A: On paper, it's classic industrial policy. Honda's history describes the plan as grouping carmakers into three categories: mass-market passenger cars with two companies, specialty cars like luxury and sports models with two or three, and minicars with two or three. Plus rules on mergers, and restrictions on new entrants.
+B: And Honda doesn't make cars yet.
+A: Honda doesn't make a single car. So if the law passes, Honda is locked out of the car business forever. And Soichiro is livid. He goes to meet MITI's top bureaucrat, the administrative vice minister, and later he described it in a TV interview. Honda's history quotes him: I had the right to manufacture automobiles, and they couldn't enforce a law that would allow only the existing manufacturers to build them while preventing us from doing the same.
+B: So he says no to the ministry.
+A: He says no, and then he does the practical thing, which is to rush into cars before any law can pass. In June 1962 he drives a red sports car prototype around the brand-new Suzuka Circuit. At the Tokyo Motor Show that October, Honda shows three vehicles. And in 1963 they launch the T360 mini truck in August and the S500 sports car in October.
+B: A tiny truck and a tiny sports car. Which is a weird lineup, unless you know the bill.
+A: Right. Honda's history says pretty openly it was partly a strategy to qualify as both a minicar maker and a passenger car maker in time. They even dropped the 360cc sports car in favor of the 500cc version.
+B: And the bill?
+A: Submitted to the Diet in 1963, the session ended without passing it. Resubmitted in 1964, didn't pass again. Eventually it was just abandoned. And Honda became, in its own words, Japan's last domestic automaker.
+B: So MITI's grand plan for the car industry would have prevented Honda from existing as a car company.
+A: Yes. And then think about what Honda went on to do. In 1972 it introduces the CVCC engine, which was the first engine to meet the strict emissions standards under the US Clean Air Act, without a catalytic converter. The Civic takes off during the oil shocks. And in 1982, Honda becomes the first Japanese automaker to build cars in the United States, Accords in Marysville, Ohio.
+B: So, Honda report card.
+A: Help from the state? Almost none, and at the key moment, the state tried to block it. Help from finance? A bank branch manager who believed in them in 1954. The founders? An engineer who went back to school to learn metallurgy and a business partner who told the workers the truth.
+B: And I'd add one more thing. Honda did benefit from the same protected home market as everyone else. Japanese motorcycle buyers weren't flooded with Triumphs and Harleys. So it's not a zero-help story. It's just about as close as Japanese heavy industry gets.
+A: Okay, let's go from making vehicles to the thing every factory needs first. Electricity.
+B: And I love that we're doing this one, because almost nobody outside Japan knows this story, and it's arguably as important as any car company.
+A: It's foundational. Here's the setup. Today, Japan's power grid is run by big regional companies. Tokyo Electric Power, Kansai Electric, Chubu Electric, and so on. Each region, one company, and for most of the postwar period, each one did generation, transmission, and distribution, all in one. Privately owned.
+B: Which is unusual. In much of Europe at the time, power was state-run.
+A: Very unusual. And the reason Japan ended up with that system is mostly one man. Yasuzaemon Matsunaga. Born in 1875 on Iki Island, off Nagasaki, into a merchant family.
+B: And he's Keio-educated, and that connects him to a very famous family.
+A: At Keio he meets Momosuke Fukuzawa, the adopted son-in-law of Yukichi Fukuzawa, the guy on the ten-thousand-yen note for decades. And Momosuke becomes Matsunaga's lifelong ally and rival. They go into business together trading lumber and coal, and that's how Matsunaga gets into electric railways and then electric power in northern Kyushu, around 1910.
+B: And then the two of them turn into the two poles of the whole industry.
+A: That's the beautiful part. The business historian Takeo Kikkawa has written a lot about this. Fukuzawa becomes known as the Electricity King, he builds big hydropower on the Kiso River. Matsunaga becomes known, eventually, as the Demon of Electric Power.
+B: And their philosophies were opposite.
+A: Opposite. Fukuzawa leaned toward hydro first, and toward the state running the system, with generation separated from distribution. Matsunaga was obsessed with customers and costs. Private companies, generation and distribution integrated, and a mix of hydro and thermal, because hydro alone has a seasonal problem. Japan's rivers run low in winter, when demand is high.
+B: Give me the customer stuff, because that's what I find surprising for a utility guy in the 1910s.
+A: So, in Kyushu, he cut lighting rates hard, and he scrapped a rule that said power lines wouldn't be extended unless there were at least thirty lights per pole. Which meant rural areas could actually get electricity.
+B: That's a very modern instinct. Grow the market instead of milking it.
+A: And then in 1922 he ends up running a utility in the Nagoya area that becomes Toho Electric Power. And Nagoya had terrible blackouts, and residents were furious. Kikkawa's account says Matsunaga brought his own bed to the central substation and stayed there around the clock until the outages were fixed, which took about a year.
+B: Okay, I like him now.
+A: He also sent forty-two employees overseas to study Western utilities, set up an in-house research department, and was aggressive with foreign bond financing to bring down his cost of capital. Business magazines called it scientific management.
+B: And then, the memo.
+A: The memo. In 1928 he publishes what's translated as his Personal Opinion on Electric Power Regulation. And in it, he proposes dividing the whole country into nine regions, one company per region, private ownership, a licensing system for rates, and a public utilities commission to oversee them.
+B: In 1928.
+A: In 1928. And that's almost exactly what Japan ends up with in 1951. But first, the detour.
+B: The war.
+A: The war, and the push for state control. Through the thirties, nationalist bureaucrats want the state to run the power industry. And one of the key people writing the state-control plan was Daijiro Ide, who had been Matsunaga's own right-hand man in his research department, and who left out of frustration with the industry.
+B: Oh, that's brutal. His protege goes to the other side.
+A: His protege drafts the plan he's fighting. And Matsunaga loses. In 1939, the state takes control of electric power. A national company, Nippon Hassoden, takes over generation and transmission, and almost all private power companies, including Matsunaga's Toho Electric, are dissolved by 1942.
+B: And what does he do?
+A: He retires from business completely and spends the war in seclusion. He becomes a serious tea master, under the tea name Jian. He's actually remembered as one of the great tea men of modern Japan.
+B: So the Demon of Electric Power spends the war doing the tea ceremony.
+A: Which is a very Japanese plot twist. And Kikkawa's assessment of the state-control period is pretty damning. He says it shut down the creativity of private managers, a centralized mostly-hydro system caused supply and cost problems, and it split generation from distribution.
+B: So again, state control actually underperformed.
+A: In this case, clearly. And after the war, power is a crisis. Blackouts everywhere, not enough coal, the grid can't support recovery. And the American occupation wants to break up Nippon Hassoden as part of its deconcentration program.
+B: So Matsunaga comes back.
+A: In 1949, at seventy-four years old, he becomes chairman of the Electricity Industry Reorganization Council. And he pulls out his plan from 1928. Nine regions, private, integrated.
+B: And GHQ just agrees?
+A: No, and this is where the research is really fun. A Japanese historian went through the occupation records in Maryland, and the GHQ side kept changing its mind. It considered splitting the country into five, seven, nine, or ten regions. Matsunaga stuck with nine the whole way. The Diet also stalled, so the reorganization was finally imposed by a cabinet order under the occupation's authority, in November 1950. And in May 1951, the nine regional power companies are born.
+B: So the system that ran Japan's electricity for the next sixty-plus years was basically one stubborn old man's memo from 1928.
+A: Pretty much. Okinawa Electric was added in 1988 to make ten, and the system really only started to change with retail liberalization in 2016 and the legal separation of transmission in 2020.
+B: And the demon nickname comes from what?
+A: From what he did next, mostly. The new companies are broke and the grid is falling apart. According to the research institute he founded, the companies wanted a seventy-six percent rate increase. The public was furious, politicians were furious, and Matsunaga defended it anyway, arguing Japan had to look ten and twenty years ahead and fund new power plants. That's when the name really stuck. In the end the increase was put through on GHQ's orders.
+B: And did it work?
+A: According to that same account, power company stocks rallied, and the industry was able to raise money for new generation, which fed directly into the high-growth era. He went on to found the Central Research Institute of Electric Power Industry, pushed the shift from hydro to thermal and from coal to oil, and kept fighting the government on policy until he died in 1971 at ninety-five.
+B: Okay, so now the dam. Because the nine companies are born, they have a mandate, and Kansai Electric decides to do something insane.
+A: Kurobe. Or Kuroyon, which is short for Kurobe River Number Four Power Station. It's in the Northern Alps, in Toyama prefecture, in a gorge so remote that surveyors in the twenties were walking narrow trails cut into the cliffs.
+B: And why is Kansai Electric, which serves Osaka, building a dam in Toyama?
+A: Because Osaka is short on power and the Kurobe River has an enormous drop. The water rights had been with prewar companies, and after reorganization Kansai Electric inherits the Kuroyon plan. And the man who makes the call is its first president, Shiro Otagaki.
+B: Who was a railway guy.
+A: A railway executive. Before Kansai Electric, he ran the Keihanshin Express Railway, which is the Hankyu group, and he had a reputation for handling tough labor situations. In 1956, Kansai Electric starts construction. And according to a Japanese civil engineering history of the project, the cost came to about five times Kansai Electric's capital at the time.
+B: Five times its capital.
+A: Five times. And Otagaki has a line about it that gets quoted in every Japanese account of the dam. Roughly, a project a manager takes on with total confidence isn't really work. If there's a seventy percent chance of success, you go ahead with conviction. Otherwise you can never do anything real.
+B: That's a founder line, coming from a utility CEO.
+A: It's a founder line. And about a quarter of the money came from the World Bank.
+B: Wait, really?
+A: Really. In June 1958 the World Bank approved a thirty-seven million dollar loan, passed through the Japan Development Bank, for Kurobe Number Four. Japan was a World Bank borrower in the fifties and sixties. People forget that.
+B: That's a great honesty point for the support question. The most heroic piece of Japanese infrastructure was partly financed by an international development loan.
+A: Totally. Now the construction. To even get materials up there, they have to drill an access tunnel through the mountains from the Omachi side, in Nagano. And in 1957, about one thousand six hundred and ninety meters in, they hit a fracture zone. Shattered rock, soaked with groundwater.
+B: How bad?
+A: Kansai Electric says water and sediment were pouring in at six hundred and sixty liters per second, through a fracture zone around eighty meters wide. Freezing water. It took seven months to break through.
+B: Seven months to go eighty meters.
+A: Seven months. That fight became the basis for a famous 1968 film, Kurobe no Taiyo, The Sands of Kurobe, starring Toshiro Mifune and Yujiro Ishihara.
+B: And then there's a second crisis I didn't know about until I read this.
+A: The French dam. In December 1959, the Malpasset Dam in southern France, an arch dam, collapses while it's being filled for the first time, and hundreds of people die. Understandably, that made the World Bank very nervous about arch dams. In May 1960, its advisers visit Kurobe and recommend cutting the dam's height from a hundred and eighty-six meters to a hundred and fifty, because they don't like the rock.
+B: Which would wreck the economics.
+A: Right. So Kansai Electric doesn't answer immediately. According to that engineering history, they charter an aircraft, fly rock-testing equipment in from France, test the bedrock, and run alternative designs on what was then a state-of-the-art IBM computer. And they keep the full height.
+B: That's such a great scene. You have the lender saying lower the dam, and the engineers chartering a plane.
+A: The dam was finished in 1963. A hundred and eighty-six meters, still Japan's tallest dam. The total cost was fifty-one point three billion yen, and it took about ten million worker-days.
+B: And the human cost.
+A: A hundred and seventy-one people died during surveying and construction. That number should sit with us for a second. This was built with enormous risk to the people actually building it.
+B: So what's the report card on the energy story?
+A: The state's role is complicated. The wartime state took the industry over and ran it worse. The occupation forced the breakup, and GHQ's order is what got the unpopular rate hike through. A state bank relayed a World Bank loan for Kurobe. And the system itself is a regulated regional monopoly, so this isn't a free market story either.
+B: But the architecture came from a private businessman who wrote it down in 1928, lost, waited twenty years, and came back at seventy-four.
+A: And the dam came from a CEO willing to bet five times the company's capital on a seventy percent chance.
+B: Okay, let's change gears and have a drink. Kirin.
+A: Kirin is fun because, for the support question, it's the opposite of Honda. If Honda is the outsider, Kirin is the insider. And it doesn't even start Japanese.
+B: Yokohama, 1870.
+A: Yokohama, 1870. The port opened to foreign trade about a decade earlier, and it's full of foreign merchants and sailors, and ships carry beer because it keeps on long voyages. And an American brewer of Norwegian origin named William Copeland opens the Spring Valley Brewery in Yamate, up on the bluff.
+B: And why there?
+A: Water. Mitsubishi's own history of the Yokohama connection makes the point that you can import everything for beer except water. Yamate had good spring water. Copeland used the spring to turn a water wheel to grind malt, and he brewed in the cold months, from October to March, to keep the wort cool.
+B: Pure startup improvisation.
+A: Total improvisation. And the beer sold well. It was shipped to Tokyo, Nagasaki, Kobe, Hakodate, even Shanghai and Saigon. He also trained Japanese brewers, which is why he's sometimes called the father of Japan's beer industry.
+B: And then he goes bankrupt.
+A: In 1884, Spring Valley fails. And in 1885 a new company, Japan Brewery, takes over the site. And here's where the cast gets very interesting. The deal is brokered by Thomas Blake Glover.
+B: Glover. The Scottish merchant from Nagasaki.
+A: The Scottish merchant who had helped arm the rebel domains that overthrew the shogunate, and who was deeply tied to Mitsubishi. Japan Brewery is incorporated in Hong Kong under the names of two foreigners, but the money behind it includes a group of Japanese investors, among them Yanosuke Iwasaki, then the head of Mitsubishi.
+B: So within fifteen years, the foreign startup is effectively being refinanced by the zaibatsu.
+A: Exactly. And Japan Brewery goes all in on German-style lager. German brewers, German equipment, imported malt and hops. In 1888 they launch a beer called Kirin, and they sign up the trading house Meidi-ya to distribute it nationwide.
+B: And the name?
+A: The Kirin is the mythical creature, the qilin from Chinese legend, not the giraffe, even though the same word means giraffe in modern Japanese. According to Mitsubishi's account, the name was suggested by Heigoro Shoda, one of Mitsubishi's top executives. And the bigger, now-famous label, with the creature taking up most of it, is said to have been Glover's idea, around 1889.
+B: And there's the secret in the label.
+A: There's the secret. If you look closely at the kirin on the label, the katakana characters ki, ri, and n are hidden in its mane and tail. It's real, Kirin acknowledges it, and the reason it was done is a bit of a mystery. Next time you're at an izakaya, pick up a bottle and look.
+B: I'm doing that tonight, by the way.
+A: Then 1901, the government introduces a beer tax, and lots of small brewers fold or merge. And in 1907, the Kirin Brewery Company is established, with investment from the Iwasaki family, Mitsubishi's holding company, and Meidi-ya, and it takes over the Kirin brand.
+B: So, very directly, Kirin is a Mitsubishi company.
+A: Very directly. It's still considered a core member of the Mitsubishi group today. And then in 1923, the Great Kanto earthquake destroys the Yamate brewery. The company history says employees started rescue work the next morning and handed out the beer left in storage to people in the city.
+B: And they rebuild where?
+A: In Namamugi, in Tsurumi, on the canal, with railway access. Which is a lovely bit of history, because Namamugi is where the Namamugi Incident happened in 1862, when samurai from Satsuma killed a British merchant, which led to a war between Britain and Satsuma.
+B: And Satsuma later became one of Glover's clients.
+A: The threads all cross in Yokohama. The Kirin Yokohama brewery is still there in Namamugi.
+B: Okay, so the postwar part is where Kirin becomes a case study.
+A: Right. Before the war, the giant of Japanese beer was Dai Nippon Beer. And in 1949, under the occupation's anti-monopoly program, Dai Nippon is split into two, Asahi and Nippon Beer, which later becomes Sapporo.
+B: And Kirin isn't split.
+A: Kirin isn't split. And at that point, Kirin's market share is about twenty-five percent. Then it just eats the market. By 1972 it's above sixty percent, and it peaks at about sixty-four percent in 1979.
+B: How?
+A: A big part of it is that Kirin bet on drinking at home. As Japan gets refrigerators in the high-growth era, beer moves from beer halls and restaurants to liquor stores and the home fridge. Asahi and Sapporo were split along regional lines and were more focused on bars and restaurants. Kirin had a national brand, and that classic, bitter Kirin Lager taste.
+B: And then it gets so big it's scared of itself.
+A: That's the great twist. With a share in the sixties, Kirin started worrying that the antitrust authorities might break it up. So in the late seventies it deliberately held back on expansion, advertising, and investment.
+B: The company deliberately chose not to grow because of antitrust worries.
+A: According to the business histories, yes. And that opened the door. In 1987, Asahi, which had been sliding toward irrelevance, launches Super Dry. Crisp, dry, totally different from Kirin Lager. It's an enormous hit, and by around the turn of the century, Asahi has passed Kirin.
+B: Which is the whole Innovator's Dilemma in a beer can.
+A: It's a beautiful case. The incumbent with zaibatsu backing, a national distribution machine, and a dominant product, beaten by the underdog that had been broken up by the Americans.
+B: So Kirin's support report card is easy.
+A: Easy. Founded by a foreigner, rescued and refinanced by Mitsubishi people, distributed by a big trading house, and then handed a market when the occupation split up its main rival. And then hobbled by its own success.
+B: Okay, and our last company, Namco, which is maybe my favorite founding story of the whole episode.
+A: Same city, too. Masaya Nakamura is born in Yokohama on Christmas Eve, 1925. He studies shipbuilding and graduates from the Yokohama Institute of Technology in 1948.
+B: Which is a tough time to want to build ships in Japan.
+A: The worst. He can't get work in his field. His father had a business repairing shotguns in a Tokyo department store, and the family also made pop-cork toy guns. And on June 1, 1955, Nakamura starts his own company, Nakamura Seisakusho.
+B: And the founding asset is legendary.
+A: Two mechanical rocking horses. He bought them with a few thousand dollars' worth of capital, and because the competition for good spots was so stiff, they had to go on the roof of a department store.
+B: Which is actually a very specific Japanese thing.
+A: It is. If you grew up in postwar Japan, department store rooftops had little amusement areas. Kiddie rides, coin-operated games, sometimes a tiny Ferris wheel. Parents would shop downstairs and kids would ride upstairs.
+B: And Nakamura was the guy taking care of the horses himself.
+A: Personally. According to Steven Kent's history of video games, every day he cleaned the rides, repaired them when needed, and greeted the mothers as they came in with their kids.
+B: That's the most bootstrapped thing in this episode. Honda had five hundred engines. This guy has two horses.
+A: Two horses. And then in the early sixties he lands a deal with Mitsukoshi, one of the oldest department store chains in Japan. He installs a ride called the Roadway Race on one store roof, kids love it, and Mitsukoshi asks him to do the same for all its stores.
+B: So the first big break is a distribution deal.
+A: It's a distribution deal. And he starts designing his own machines. Periscope, in 1965, is described as one of the first games he designed himself. Then a run of electromechanical racing games through the seventies.
+B: And then, Atari.
+A: Atari. Nolan Bushnell had set up a Japanese branch, Atari Japan, and it was struggling. In 1974 it was put up for sale, and Nakamura bought it for five hundred thousand dollars, outbidding Sega, which had offered fifty thousand.
+B: Ten times Sega's bid.
+A: Ten times. And it got him the right to release Atari games in Japan. Then in 1976 Bushnell sends him Breakout, and Nakamura thinks it's a sure hit. But he's only allowed to distribute it, not manufacture it, and the units don't come fast enough. And the market fills up with counterfeit Breakout machines.
+B: And there's a wild story here.
+A: There's a wild story, and it comes from Kent's book, in Nakamura's telling. He traced the counterfeits to a yakuza group, and he went and met their boss to ask them to stop. And the boss offered to suppress Nakamura's competitors and make him the biggest video game company in Japan.
+B: And he says no.
+A: He says no. He was afraid it would destroy both his company and the industry. Instead, he ends up producing Breakout units himself, without Atari's permission, which Atari later took legal action over.
+B: So, not a saint either.
+A: Not a saint. But Breakout is a huge success for him. In 1977 the company renames itself Namco, from Nakamura Manufacturing Company. And then he decides they need to make their own games. He buys surplus NEC microcomputers and has his engineers take them apart to learn the hardware.
+B: Learning by disassembly. Same move as Honda with the radio engines.
+A: Same move. The first in-house game is Gee Bee, in 1978, designed by a young hire named Toru Iwatani. Then Galaxian in 1979. And then in 1980, Iwatani's next game.
+B: Pac-Man.
+A: Pac-Man. Iwatani has said the shape was inspired by a pizza with a slice missing. In Japan it was called Puck Man, and according to the Washington Post's obituary of Nakamura, the name idea traces back to paku paku, the Japanese sound for munching. In the US it sold over four hundred thousand arcade units.
+B: And Nakamura's reaction?
+A: In a 1983 interview quoted by the New York Times, he said he never thought it would be this big.
+B: And then Namco becomes a powerhouse.
+A: Galaga, Dig Dug, Pole Position, Xevious. In 1985, when Warner split up Atari, Nakamura ended up with a sixty percent stake in Atari Games, the arcade side, which is a fun reversal. The guy who bought Atari's struggling Japanese branch ends up controlling Atari's arcade business. Later came Ridge Racer and Tekken, and in 2005 Namco merged with Bandai.
+B: And the state?
+A: The state shows up at the end. In 1997, MITI honored Nakamura for his contributions to computer entertainment, and in 2007 he received the Order of the Rising Sun. He died in January 2017, at ninety-one.
+B: So the state's contribution to Namco was a medal, forty years later.
+A: Basically. Namco is a zero-subsidy story. What it had was a postwar consumer culture with department store rooftops, a willingness to buy a struggling foreign business at the right moment, and an unusual taste for testing every game himself. The New York Times obituary says he would sometimes test a game for up to twenty-three hours at a stretch.
+B: Okay. Let's zoom out. Five companies. What's the answer to the question we started with? Did Japanese companies flourish without support?
+A: I think the honest answer is, it depends a lot on the industry. And the pattern is actually pretty clean once you lay them side by side.
+B: Go through it.
+A: The heavy, capital-intensive, strategic stuff got a lot of help. Toyota got a licensing law that pushed Ford and GM out, a Bank of Japan-brokered rescue, American military truck orders, and years of tariff protection. The power companies were literally designed through a government council and imposed by occupation order, and the biggest dam got a World Bank loan. Kirin was born inside the Mitsubishi network.
+B: And the further you get from what the state considered strategic, the less help there is.
+A: Right. Honda got a bank manager and a hostile ministry. Namco got nothing until the medals.
+B: And there's a famous book on this, right? The pro-MITI case.
+A: Chalmers Johnson's MITI and the Japanese Miracle, from 1982. It's the classic argument that Japan was a developmental state, where elite bureaucrats steered industry. It's a serious book and it's not wrong that the ministries mattered a lot. But our stories add some important caveats.
+B: Like what?
+A: One, the state's own designs often failed. The Commerce Ministry's car prototypes in the early thirties went nowhere. Wartime state control of electricity underperformed, by the account of Japan's leading business historian on the subject. And MITI's plan to consolidate carmakers in the sixties would have kept Honda out of cars. It just never passed.
+B: And there are other examples outside our five.
+A: There are. Sony is a well-known one. In the early fifties, MITI was slow to approve Sony paying for a license to Western Electric's transistor patents, because the ministry didn't think a small company should spend scarce foreign currency on that. And there's a famous story, which I'd file under legend, that when Kawasaki Steel wanted to build a big integrated steelworks in Chiba in the early fifties, the governor of the Bank of Japan said he'd let weeds grow on the site.
+B: And both of those worked out anyway.
+A: Both turned out to be big successes. So my read is, the state was great at setting the board. Protected markets, cheap capital through banks, licenses, infrastructure. It was much worse at picking the actual winners.
+B: And I think there's a second pattern that's more interesting than the state thing. Look at how scarcity shaped each company.
+A: Say more.
+B: Toyota couldn't afford inventory, so it invented just-in-time. Honda couldn't afford to make engines, so it reworked army surplus ones, and then had to learn metallurgy from scratch. Matsunaga built the power industry around customers because in the 1910s there weren't enough of them yet. Namco started with two horses. And the one company that was most comfortable, Kirin at sixty-plus percent share, is the one that got blindsided.
+A: That's a really good point. The constraint was the strategy. And the other recurring thing is people literally taking things apart. Sakichi rebuilding looms out of wood. Kiichiro studying Ford plants. Honda disassembling every radio engine. Namco disassembling NEC microcomputers.
+B: Learn by taking it apart. It's the Japanese version of reverse engineering, and then the second step is always to make it better than the original.
+A: And then the pairs. So many of these stories are a duo. Sakichi and Kiichiro. Honda and Fujisawa. Matsunaga and Fukuzawa, rivals who defined each other. Nakamura and Iwatani.
+B: Okay, so let's do the Acquired thing and pick favorite lessons. What's yours?
+A: Mine is the Platt patent sale. Selling the crown jewel of your current business to fund a completely different business that won't make money for years. Most companies can't do that emotionally. The Toyodas did, and the money came from a British company that was arguably their competitor.
+B: Mine is Matsunaga's memo. He wrote the right answer in 1928, lost the political fight, spent the war doing tea ceremony, and then at seventy-four got to implement it almost word for word. Sometimes being right early just means you have to outlive the people who disagreed.
+A: That's a great one. And a runner-up for me is Otagaki's seventy percent rule. If you're a hundred percent sure, it isn't really a bet.
+B: And mine is the honest bit. A hundred and seventy-one people died building Kurobe. Toyota's founder lost his job over layoffs he swore he'd never do. These aren't clean stories. The miracle had a real cost.
+A: Agreed. And if you're in Japan, and some listeners are, a few of these are actually visitable. The Toyota Commemorative Museum of Industry and Technology in Nagoya is on the site of an original Toyoda spinning and weaving plant, and you can see old looms demonstrated.
+B: And the Kirin Yokohama brewery in Namamugi does tours, and you can go to the Kurobe Dam itself on the Tateyama Kurobe Alpine Route. Though the route closes for the winter at the end of November, so the timing is tight.
+A: Okay, that's our episode. Toyota, Honda, the Demon of Electric Power and Kurobe, Kirin, and Namco.
+B: If there's a company you want us to do next, Sony, Nintendo, Mitsubishi, Komatsu, let us know. There are a lot more of these.
+A: There really are. Thanks for listening.
+B: See you next time.

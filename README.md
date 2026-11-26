@@ -8,6 +8,7 @@ This repo turns written articles (filings, blog posts, X posts and threads, and 
 
 | Episode | Source | Length |
 |---|---|---|
+| [Built From Nothing? The founding stories of Japanese industry](https://rbs11.github.io/podcasts/japan-founders/) | Company histories (Toyota, Honda, Kansai Electric, Kirin, Mitsubishi), World Bank records, and academic business history | ~60 min |
 | [Anthropic S-1: key takeaways](https://rbs11.github.io/podcasts/anthropic-s1/) | Anthropic's S-1 registration statement and public commentary on X | ~21 min |
 | [Thorsten Ball: how I work with agents](https://rbs11.github.io/podcasts/thorsten-ball-agents/) | Thorsten Ball's X article "How I work with Agents… as of October 2026" and replies | ~22 min |
 
